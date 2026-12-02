@@ -1,44 +1,71 @@
-
 # Student Management System
 
-A console-based Student Management System developed using Python.
+A console-based Student Management System developed using Python. This application helps manage student records with features like adding, searching, updating, deleting, sorting, and generating student reports.
 
 ## Features
-- Add Student
+
+- Add New Student
 - View All Students
 - Search Student by ID
 - Update Student Details
-- Delete Student
+- Delete Student with Confirmation
 - Sort Students by Name
 - Sort Students by Marks
-- Calculate Student Grades
+- Automatic Grade Calculation
 - Generate Student Reports
-- Store Student Records using JSON
+  - Total Number of Students
+  - Average Marks
+  - Topper Details
+- Store and Load Student Records using JSON
 - Input Validation
-- Exception Handling
+- Prevent Duplicate Student IDs
 
 ## Technologies Used
+
 - Python
-- Object-Oriented Programming (OOP)
-- JSON Module
+- JSON
 - File Handling
+- Object-Oriented Programming (OOP)
+
+## Project Structure
+
+```text
+Student-Management-System/
+│
+├── main.py
+├── README.md
+└── students.json  (created automatically)
+```
 
 ## How to Run
-1. Install Python 3.
-2. Open the project folder in VS Code.
-3. Open the terminal.
-4. Run the following command:
+
+1. Clone this repository:
+
+```bash
+git clone https://github.com/rudrajena940-wq/student-management-system.git
+```
+
+2. Open the project folder.
+
+3. Run the application:
 
 ```bash
 python main.py
 ```
 
-## Project Structure
-```text
-Student-Management-System/
-├── main.py
-└── README.md
-```
+## Grade Calculation
 
-## Author
-Rudra
+| Marks | Grade |
+|---|---|
+| 90–100 | A+ |
+| 80–89 | A |
+| 70–79 | B |
+| 60–69 | C |
+| 40–59 | D |
+| Below 40 | Fail |
+
+
+
+**Rudra Jena**
+
+GitHub: https://github.com/rudrajena940-wq
